@@ -1,3 +1,11 @@
+## December 18th, 2026
+
+Apologies for the relatively quick resubmission. A reviewer identified a bug in one of the functions (`identify_argcandidates_shared`), which we corrected. 
+
+## R CMD check results
+
+0 errors | 0 warnings | 0 notes
+
 ## November 13th, 2026
 
 ### CRAN Submission comments
