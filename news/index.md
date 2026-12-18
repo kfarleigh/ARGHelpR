@@ -1,8 +1,6 @@
 # Changelog
 
-## ARGHelpR 1.0.0
-
-CRAN release: 2026-12-05
+## ARGHelpR 1.0.1
 
 - December 18th, 2026
 
