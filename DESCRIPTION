@@ -1,6 +1,6 @@
 Package: ARGHelpR
 Title: Summarize and Visualize Ancestral Recombination Graphs 
-Version: 1.0.0
+Version: 1.0.1
 Authors@R: 
     c(person("Keaka", "Farleigh", , "keakafarleigh@gmail.com", role = c("aut", "cre", "cph"), comment = c(ORCID = "0000-0002-9195-121X")),
     person("Dylan K.","Highland", , "dylan.highland@virginia.edu", role = c("aut", "ctb"), comment = c(ORCID = "0009-0000-2757-9161")),

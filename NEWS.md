@@ -1,4 +1,4 @@
-# ARGHelpR 1.0.0
+# ARGHelpR 1.0.1
 - December 18th, 2026
 
 - Fixed a bug in `identify_argcandidates_shared` that used the test data to define thresholds rather than the background distribution. 
